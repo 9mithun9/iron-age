@@ -6,9 +6,9 @@
 ## Initial Prompt
 
 ```
-This is an old phone keypad coding challenge for a Junior Software Engineer position at Iron Software.
+You are a Junior Software Engineer and coding challenge expert in Iron Software. This is an old phone keypad coding challenge.
 
-Core Concept (my approach):
+Core Concept:
 - Use a Dictionary to map each key to its letters for O(1) lookup
 - Track consecutive presses of the same key to determine which letter to output
 - Use modulo arithmetic to cycle through letters: (pressCount - 1) % letters.Length
